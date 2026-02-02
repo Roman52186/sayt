@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Саратовская область</title>
+    <style>
+        .header {
+            background: rgba(17, 52, 146, 0.932);
+            padding: 20px;
+            border-bottom: 1px solid #ccc;
+        }
+       
+        .header h1 {
+            margin: 0;
+            color: white;
+        }
+       
+        .nav {
+            margin-top: 10px;
+        }
+       
+        .nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: white;
+        }
+       
+        .nav a:hover {
+            text-decoration: underline;
+        }
+       
+        .content {
+            padding: 20px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .container {
+            display: flex;
+            gap: 25px;
+            padding: 50px;
+            flex-wrap: wrap;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+        }
+        
+        .cell {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+            user-select: none;
+        }
+        
+        .cell:hover {
+            transform: scale(1.25);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+            z-index: 10;
+        }
+        
+        /* Альтернативные цвета для ячеек */
+        .cell:nth-child(2) {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .cell:nth-child(3) {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .cell:nth-child(4) {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+        
+        .cell:nth-child(5) {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+        
+        .cell:nth-child(6) {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        
+        .cell:nth-child(7) {
+            background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);
+            color: #333;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-top: 40px;
+            font-size: 36px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Ученые Саратовской области</h1>
+        
+    </div>
+    <h1>Саратовская область</h1>
+
+    
+    <div id="map-container">
+        <img src="87fhvhdz.jpg" id="map-image" alt="Карта Таможенной области" usemap="#citymap">
+    </div>
+    
+    <div style="margin-top: 30px; padding: 15px; background: #f8f9fa; border-radius: 5px;">
+
+     <p class="subtitle">Нажмите на интересующую вас личность</p>
+    
+    <div class="container">
+        <div class="cell">Фёдор Абрамович Блинов</div>
+        <div class="cell">Николай Николаевич Семёнов</div>
+        <div class="cell">Николай Максимович Тулайков</div>
+        <div class="cell">Алексей Павлович Шехурдин</div>
+        <div class="cell">Порфирий Иванович Бахметьев</div>
+        <div class="cell">Василий Иванович Разумовский</div>
+        <div class="cell">Сергей Романович Миротворцев</div>
+    </div>
+      
+</body>
+</html>
